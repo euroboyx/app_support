@@ -1,39 +1,77 @@
-Create a complete, professional application support website using GitHub Pages.
 
-Repository: app-support
 
-Design direction:
+<!DOCTYPE html>
 
-* Clean, minimalist, Apple-inspired design.
-* Modern typography and generous white space.
-* Responsive desktop and mobile layouts.
-* Light and dark mode support.
-* Easily expandable to accommodate future applications.
+<html lang="en">
 
-Website structure:
+<head>
 
-* index.html — Application support landing page.
-* haven/index.html — Haven overview.
-* haven/support.html — Haven support page.
-* haven/privacy.html — Haven privacy policy.
-* assets/styles.css — Shared stylesheet.
+<meta charset="UTF-8">
 
-Application: Haven
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-Haven is a private personal journal and wellness companion offering curated educational resources, including PCOS-related information.
+<title>Application Support</title>
 
-The application does not require account registration. Journal entries are stored locally on the device. External educational articles open directly on their original publishers’ websites through the user’s browser.
+<style>
 
-Support email: euroboy101@gmail.com
+:root { color-scheme: light dark; }
 
-Create a professional support page with contact information, troubleshooting guidance, and a medical disclaimer.
+body {
 
-Create a privacy policy addressing local storage, data collection, tracking, external websites, device backups, data deletion, and support communications. Verify privacy claims against the application source code where available, and flag anything that cannot be verified before publication.
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
 
-The website must satisfy Apple’s App Store support and privacy-policy webpage requirements.
+    max-width: 760px;
 
-Prepare the architecture so additional applications, including Rebound Girl, can be added later without redesigning the website.
+    margin: 80px auto;
 
-Use static HTML and CSS without paid dependencies, advertising, analytics, or unnecessary JavaScript.
+    padding: 24px;
 
-Provide instructions for enabling GitHub Pages and identifying the final Support URL and Privacy Policy URL. Do not publish unverified privacy claims.
+    line-height: 1.6;
+
+}
+
+h1 { font-size: 42px; letter-spacing: -2px; }
+
+.card {
+
+    border: 1px solid #8885;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    margin: 24px 0;
+
+}
+
+a { color: #3988db; text-decoration: none; }
+
+footer { opacity: .6; margin-top: 60px; font-size: 13px; }
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Application Support</h1>
+
+<p>Support, information and privacy resources for our applications.</p>
+
+<div class="card">
+
+    <h2>Haven</h2>
+
+    <p>A personal space for reflection, understanding and well-being.</p>
+
+    <p><a href="support.html">Support &amp; Assistance</a></p>
+
+    <p><a href="privacy.html">Privacy Policy</a></p>
+
+</div>
+
+<footer>&copy; 2026. All rights reserved.</footer>
+
+</body>
+
+</html>
